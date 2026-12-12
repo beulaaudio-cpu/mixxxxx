@@ -1,0 +1,90 @@
+{
+ "model_load_s": 17.224649906158447,
+ "threads": 4,
+ "results": [
+  {
+   "track": "Ala Bolelo.mp3",
+   "duration_s": 240.0,
+   "librosa_s": 9.51,
+   "librosa_bpm": 117.5,
+   "beat_this_s": 12.9,
+   "beat_this_beats": 465,
+   "beat_this_downbeats": 123,
+   "beat_this_bpm": 120.0,
+   "beat_this_ibi_cv": 0.022,
+   "beats_per_bar": 4.04,
+   "first_downbeat_s": 0.02,
+   "rtf_beat_this": 0.054
+  },
+  {
+   "track": "Bindaas.mp3",
+   "duration_s": 254.3,
+   "librosa_s": 0.33,
+   "librosa_bpm": 152.0,
+   "beat_this_s": 12.0,
+   "beat_this_beats": 550,
+   "beat_this_downbeats": 149,
+   "beat_this_bpm": 150.0,
+   "beat_this_ibi_cv": 0.578,
+   "beats_per_bar": 3.95,
+   "first_downbeat_s": 0.52,
+   "rtf_beat_this": 0.047
+  },
+  {
+   "track": "Ooroda Oththa Don.mp3",
+   "duration_s": 212.0,
+   "librosa_s": 0.27,
+   "librosa_bpm": 152.0,
+   "beat_this_s": 10.83,
+   "beat_this_beats": 498,
+   "beat_this_downbeats": 144,
+   "beat_this_bpm": 150.0,
+   "beat_this_ibi_cv": 0.3387,
+   "beats_per_bar": 3.9,
+   "first_downbeat_s": 1.56,
+   "rtf_beat_this": 0.051
+  },
+  {
+   "track": "Oorum Blood.mp3",
+   "duration_s": 240.1,
+   "librosa_s": 0.33,
+   "librosa_bpm": 129.2,
+   "beat_this_s": 11.96,
+   "beat_this_beats": 507,
+   "beat_this_downbeats": 136,
+   "beat_this_bpm": 130.4,
+   "beat_this_ibi_cv": 0.0439,
+   "beats_per_bar": 4.0,
+   "first_downbeat_s": 1.86,
+   "rtf_beat_this": 0.05
+  },
+  {
+   "track": "Putaapu Gang.mp3",
+   "duration_s": 160.7,
+   "librosa_s": 0.24,
+   "librosa_bpm": 123.0,
+   "beat_this_s": 8.05,
+   "beat_this_beats": 345,
+   "beat_this_downbeats": 86,
+   "beat_this_bpm": 125.0,
+   "beat_this_ibi_cv": 0.2039,
+   "beats_per_bar": 4.04,
+   "first_downbeat_s": 0.0,
+   "rtf_beat_this": 0.05
+  },
+  {
+   "track": "Singari.mp3",
+   "duration_s": 208.0,
+   "librosa_s": 0.3,
+   "librosa_bpm": 117.5,
+   "beat_this_s": 9.24,
+   "beat_this_beats": 401,
+   "beat_this_downbeats": 121,
+   "beat_this_bpm": 120.0,
+   "beat_this_ibi_cv": 0.3264,
+   "beats_per_bar": 3.96,
+   "first_downbeat_s": 2.02,
+   "rtf_beat_this": 0.044
+  }
+ ]
+}

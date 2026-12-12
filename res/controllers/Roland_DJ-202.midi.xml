@@ -1,0 +1,791 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+  DJSharky - AI Automated DJ Software (fork of Mixxx, GPL-2.0-or-later)
+  Developer: Sanjay C. AI-assisted code (Claude). Based on Mixxx.
+  Roland DJ-202 mapping. See Roland_DJ-202-scripts.js for which MIDI codes are
+  confirmed and which (jog wheel, SYNC, browse encoder) still need a check on
+  real hardware with the controllerDebug command-line option.
+-->
+<MixxxControllerPreset mixxxVersion="2.1.0+" schemaVersion="1">
+    <info>
+        <name>Roland DJ-202</name>
+        <author>Sanjay C (AI-assisted, Claude)</author>
+        <description>2-deck mapping for the Roland DJ-202: transport, sync, mixer, EQ, filter, tempo, jog wheel, hotcue and loop pads, library browse and load.</description>
+    </info>
+    <controller id="DJ-202">
+        <scriptfiles>
+            <file functionprefix="DJ202" filename="Roland_DJ-202-scripts.js"/>
+        </scriptfiles>
+        <controls>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.play</key>
+                <description>PLAY (0x90)</description>
+                <status>0x90</status>
+                <midino>0x00</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.cue</key>
+                <description>CUE (0x90)</description>
+                <status>0x90</status>
+                <midino>0x01</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.sync</key>
+                <description>SYNC (0x90)</description>
+                <status>0x90</status>
+                <midino>0x02</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pfl</key>
+                <description>HEADPHONE CUE (0x90)</description>
+                <status>0x90</status>
+                <midino>0x1B</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.wheelTouch</key>
+                <description>JOG TOUCH (0x90)</description>
+                <status>0x90</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.play</key>
+                <description>PLAY (0x91)</description>
+                <status>0x91</status>
+                <midino>0x00</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.cue</key>
+                <description>CUE (0x91)</description>
+                <status>0x91</status>
+                <midino>0x01</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.sync</key>
+                <description>SYNC (0x91)</description>
+                <status>0x91</status>
+                <midino>0x02</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pfl</key>
+                <description>HEADPHONE CUE (0x91)</description>
+                <status>0x91</status>
+                <midino>0x1B</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.wheelTouch</key>
+                <description>JOG TOUCH (0x91)</description>
+                <status>0x91</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.play</key>
+                <description>PLAY (0x92)</description>
+                <status>0x92</status>
+                <midino>0x00</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.cue</key>
+                <description>CUE (0x92)</description>
+                <status>0x92</status>
+                <midino>0x01</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.sync</key>
+                <description>SYNC (0x92)</description>
+                <status>0x92</status>
+                <midino>0x02</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pfl</key>
+                <description>HEADPHONE CUE (0x92)</description>
+                <status>0x92</status>
+                <midino>0x1B</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.wheelTouch</key>
+                <description>JOG TOUCH (0x92)</description>
+                <status>0x92</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.play</key>
+                <description>PLAY (0x93)</description>
+                <status>0x93</status>
+                <midino>0x00</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.cue</key>
+                <description>CUE (0x93)</description>
+                <status>0x93</status>
+                <midino>0x01</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.sync</key>
+                <description>SYNC (0x93)</description>
+                <status>0x93</status>
+                <midino>0x02</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pfl</key>
+                <description>HEADPHONE CUE (0x93)</description>
+                <status>0x93</status>
+                <midino>0x1B</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.wheelTouch</key>
+                <description>JOG TOUCH (0x93)</description>
+                <status>0x93</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.keylock</key>
+                <description>KEYLOCK (0x90)</description>
+                <status>0x90</status>
+                <midino>0x0D</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.keylock</key>
+                <description>KEYLOCK (0x91)</description>
+                <status>0x91</status>
+                <midino>0x0D</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.wheelTurn</key>
+                <description>JOG TURN (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.wheelTurn</key>
+                <description>JOG TURN (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.wheelTurn</key>
+                <description>JOG TURN (0xB2)</description>
+                <status>0xB2</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.wheelTurn</key>
+                <description>JOG TURN (0xB3)</description>
+                <status>0xB3</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.gain</key>
+                <description>GAIN (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x16</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.filter</key>
+                <description>FILTER (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x1A</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.volume</key>
+                <description>VOLUME (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x1C</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.eq</key>
+                <description>EQ HIGH (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x1D</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.eq</key>
+                <description>EQ MID (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x1E</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.eq</key>
+                <description>EQ LOW (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x1F</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.tempoMsb</key>
+                <description>TEMPO MSB (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x09</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.tempoLsb</key>
+                <description>TEMPO LSB (0xB0)</description>
+                <status>0xB0</status>
+                <midino>0x29</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.gain</key>
+                <description>GAIN (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x16</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.filter</key>
+                <description>FILTER (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x1A</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.volume</key>
+                <description>VOLUME (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x1C</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.eq</key>
+                <description>EQ HIGH (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x1D</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.eq</key>
+                <description>EQ MID (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x1E</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.eq</key>
+                <description>EQ LOW (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x1F</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.tempoMsb</key>
+                <description>TEMPO MSB (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x09</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.tempoLsb</key>
+                <description>TEMPO LSB (0xB1)</description>
+                <status>0xB1</status>
+                <midino>0x29</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.crossfaderMsb</key>
+                <description>CROSSFADER MSB</description>
+                <status>0xBF</status>
+                <midino>0x08</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.crossfaderLsb</key>
+                <description>CROSSFADER LSB</description>
+                <status>0xBF</status>
+                <midino>0x28</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.browse</key>
+                <description>BROWSE TURN</description>
+                <status>0xBF</status>
+                <midino>0x00</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.browse</key>
+                <description>BROWSE TURN (SHIFT)</description>
+                <status>0xBF</status>
+                <midino>0x01</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.loadTrack</key>
+                <description>LOAD DECK 1</description>
+                <status>0x9F</status>
+                <midino>0x02</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.loadTrack</key>
+                <description>LOAD DECK 2</description>
+                <status>0x9F</status>
+                <midino>0x03</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 1 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x01</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 2 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x02</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 3 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x03</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 4 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x04</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 5 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x05</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 6 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 7 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x07</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 8 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x08</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 9 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x09</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 10 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x0A</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 11 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x0B</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 12 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x0C</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 13 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x0D</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 14 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x0E</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 15 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x0F</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 16 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x10</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 17 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x11</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 18 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x12</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 19 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x13</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 20 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x14</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 21 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x15</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 22 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x16</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 23 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x17</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 24 (0x94)</description>
+                <status>0x94</status>
+                <midino>0x18</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 1 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x01</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 2 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x02</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 3 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x03</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 4 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x04</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 5 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x05</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 6 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x06</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 7 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x07</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 8 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x08</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 9 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x09</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 10 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x0A</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 11 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x0B</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 12 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x0C</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 13 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x0D</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 14 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x0E</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 15 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x0F</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 16 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x10</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 17 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x11</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 18 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x12</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 19 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x13</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 20 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x14</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 21 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x15</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 22 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x16</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 23 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x17</midino>
+                <options><script-binding/></options>
+            </control>
+            <control>
+                <group>[Master]</group>
+                <key>DJ202.pad</key>
+                <description>PAD 24 (0x95)</description>
+                <status>0x95</status>
+                <midino>0x18</midino>
+                <options><script-binding/></options>
+            </control>
+        </controls>
+        <outputs/>
+    </controller>
+</MixxxControllerPreset>

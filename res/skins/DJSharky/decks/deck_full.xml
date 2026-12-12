@@ -1,0 +1,115 @@
+<Template>
+  <WidgetGroup>
+    <ObjectName>DeckContainer</ObjectName>
+    <Layout>horizontal</Layout>
+    <SizePolicy>me,min</SizePolicy>
+    <Children>
+
+      <WidgetGroup>
+        <ObjectName>Deck<Variable name="ChanNum"/></ObjectName>
+        <Layout>horizontal</Layout>
+        <SizePolicy>me,min</SizePolicy>
+        <Children>
+
+          <WidgetGroup>
+            <ObjectName>DeckRows12345</ObjectName>
+            <SizePolicy>me,min</SizePolicy>
+            <Layout>vertical</Layout>
+            <Children>
+
+              <Template src="skins:DJSharky/decks/row_1_keyVinylFx.xml"/>
+
+              <WidgetGroup>
+                <ObjectName>DeckRows234</ObjectName>
+                <SizePolicy>me,min</SizePolicy>
+                <Layout>horizontal</Layout>
+                <Children>
+
+                  <!-- Platter on the outer-left side (decks 2/4) -->
+                  <WidgetGroup>
+                    <Layout>horizontal</Layout>
+                    <SizePolicy>f,f</SizePolicy>
+                    <Children>
+                      <WidgetGroup>
+                        <ObjectName>SpinnyCoverContainer_Big</ObjectName>
+                        <Layout>horizontal</Layout>
+                        <SizePolicy>f,f</SizePolicy>
+                        <Children>
+                          <SingletonContainer>
+                            <ObjectName>SpinnyCoverart<Variable name="ChanNum"/></ObjectName>
+                          </SingletonContainer>
+                        </Children>
+                        <Connection>
+                          <ConfigKey>[Skin],show_big_spinny_or_cover</ConfigKey>
+                          <BindProperty>visible</BindProperty>
+                        </Connection>
+                      </WidgetGroup><!-- SpinnyCoverContainer_Big -->
+                    </Children>
+                    <Connection>
+                      <ConfigKey>[DJSharky],platter_first_<Variable name="ChanNum"/></ConfigKey>
+                      <BindProperty>visible</BindProperty>
+                    </Connection>
+                  </WidgetGroup>
+
+                  <WidgetGroup>
+                    <SizePolicy>me,min</SizePolicy>
+                    <Layout>vertical</Layout>
+                    <Children>
+                      <Template src="skins:DJSharky/decks/row_2_3_TitleArtistTime.xml" />
+                      <Template src="skins:DJSharky/decks/row_4_overviewSpinny.xml" />
+                    </Children>
+                  </WidgetGroup>
+
+                  <!-- Platter on the inner-right side (decks 1/3), next to the mixer -->
+                  <WidgetGroup>
+                    <Layout>horizontal</Layout>
+                    <SizePolicy>f,f</SizePolicy>
+                    <Children>
+                      <WidgetGroup>
+                        <ObjectName>SpinnyCoverContainer_Big</ObjectName>
+                        <Layout>horizontal</Layout>
+                        <SizePolicy>f,f</SizePolicy>
+                        <Children>
+                          <SingletonContainer>
+                            <ObjectName>SpinnyCoverartB<Variable name="ChanNum"/></ObjectName>
+                          </SingletonContainer>
+                        </Children>
+                        <Connection>
+                          <ConfigKey>[Skin],show_big_spinny_or_cover</ConfigKey>
+                          <BindProperty>visible</BindProperty>
+                        </Connection>
+                      </WidgetGroup><!-- SpinnyCoverContainer_Big -->
+                    </Children>
+                    <Connection>
+                      <ConfigKey>[DJSharky],platter_first_<Variable name="ChanNum"/></ConfigKey>
+                      <Transform><Not/></Transform>
+                      <BindProperty>visible</BindProperty>
+                    </Connection>
+                  </WidgetGroup>
+
+                </Children>
+              </WidgetGroup><!-- DeckRows234 -->
+
+              <Template src="skins:DJSharky/decks/row_5_transportLoopJump.xml" />
+
+            </Children>
+          </WidgetGroup><!-- DeckRows12345 -->
+
+          <WidgetGroup>
+            <ObjectName>DeckRateSpacer</ObjectName>
+            <SizePolicy>min,min</SizePolicy>
+            <Children/>
+            <!-- this is sized and styled in css -->
+            <Connection>
+              <ConfigKey persist="true">[Skin],show_rate_controls</ConfigKey>
+              <Transform><Not/></Transform>
+              <BindProperty>visible</BindProperty>
+            </Connection>
+          </WidgetGroup>
+
+          <Template src="skins:DJSharky/decks/rate_controls.xml"/>
+        </Children>
+      </WidgetGroup><!-- DeckN -->
+    </Children>
+  </WidgetGroup>
+</Template>
